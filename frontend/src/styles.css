@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 20% 5%, rgba(155,124,255,.18), transparent 30rem),
+    radial-gradient(circle at 80% 0%, rgba(217,180,95,.12), transparent 28rem),
+    #050506;
+  color: #f5f1e8;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+.glass {
+  background: linear-gradient(135deg, rgba(255,255,255,.10), rgba(255,255,255,.045));
+  border: 1px solid rgba(255,255,255,.12);
+  backdrop-filter: blur(20px);
+}
+
+.premium-border {
+  border: 1px solid rgba(217,180,95,.24);
+}
+
+.smooth {
+  transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .35s, background .35s, opacity .35s;
+}
+
+.smooth:hover {
+  transform: translateY(-3px);
+}

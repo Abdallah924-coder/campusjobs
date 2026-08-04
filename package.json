@@ -1,0 +1,16 @@
+{
+  "name": "campusjobs-congo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "server": "npm run dev --workspace backend",
+    "build": "npm run build --workspace frontend",
+    "start": "npm run start --workspace backend",
+    "install:all": "npm install --workspaces"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}

@@ -1,0 +1,52 @@
+services:
+  - type: web
+    name: campusjobs-congo
+    env: node
+    plan: free
+    rootDir: .
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: ADMIN_SETUP_CODE
+        sync: false
+      - key: CLIENT_URL
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ADMIN_NAME
+        sync: false
+      - key: ADMIN_PHONE
+        sync: false
+      - key: ADMIN_CITY
+        sync: false
+      - key: BREVO_API_KEY
+        sync: false
+      - key: MAIL_FROM_NAME
+        value: CampusJobs Congo
+      - key: MAIL_FROM_EMAIL
+        sync: false
+      - key: CAMPUSJOBS_MTN_NUMBER
+        sync: false
+      - key: CAMPUSJOBS_MTN_ACCOUNT_NAME
+        sync: false
+      - key: CAMPUSJOBS_USDT_BEP20_WALLET
+        sync: false
+      - key: VITE_API_URL
+        value: /api
+      - key: VITE_CAMPUSJOBS_MTN_NUMBER
+        sync: false
+      - key: VITE_CAMPUSJOBS_MTN_ACCOUNT_NAME
+        sync: false
+      - key: VITE_CAMPUSJOBS_USDT_BEP20_WALLET
+        sync: false
